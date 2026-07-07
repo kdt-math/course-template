@@ -1,0 +1,55 @@
+% ------------------------------------------------------------
+% Solution mode
+% ------------------------------------------------------------
+
+\newif\ifshowsolutions
+
+\ifdefined\CourseShowSolutions
+  \showsolutionstrue
+\else
+  \showsolutionsfalse
+\fi
+
+\NewDocumentEnvironment{solution}{O{0pt}+b}
+{%
+  \ifshowsolutions
+    \par\medskip
+    \noindent\textbf{Solution.}\par
+    #2
+    \par\medskip
+  \else
+    \par\vspace{#1}
+  \fi
+}
+{}
+
+% ------------------------------------------------------------
+% Common mathematical environments
+% ------------------------------------------------------------
+
+\RequirePackage{amsthm}
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{example}{Example}[section]
+\newtheorem{exercise}{Exercise}[section]
+\newtheorem{problem}{Problem}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}[section]
+
+% ------------------------------------------------------------
+% Learning objectives
+% ------------------------------------------------------------
+
+\NewDocumentEnvironment{learningobjectives}{}
+{%
+  \section*{Learning Objectives}
+  \begin{itemize}[leftmargin=*]
+}
+{%
+  \end{itemize}
+}

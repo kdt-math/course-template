@@ -1,0 +1,11 @@
+course-info/syllabus.tex
+guided-notes/student/main.tex
+guided-notes/student/lectures/lecture-*.tex
+guided-notes/teaching/main.tex
+guided-notes/teaching/lectures/lecture-*.tex
+homework/homework-*.tex
+exams/*.tex
+labs-projects/*.tex
+solutions/homework/*.tex
+solutions/exams/*.tex
+solutions/labs-projects/*.tex

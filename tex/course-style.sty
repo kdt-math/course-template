@@ -1,0 +1,33 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{course-style}[2026/07/07 Shared course style]
+
+% Core mathematics
+\RequirePackage{amsmath}
+\RequirePackage{amssymb}
+\RequirePackage{mathtools}
+
+% Document tools
+\RequirePackage{graphicx}
+\RequirePackage{xcolor}
+\RequirePackage{enumitem}
+\RequirePackage{xparse}
+\RequirePackage{hyperref}
+
+% Page layout
+\RequirePackage[
+  margin=1in
+]{geometry}
+
+% Course configuration
+\input{config/course.tex}
+
+% Shared commands and environments
+\input{tex/macros.tex}
+\input{tex/environments.tex}
+
+% Hyperlinks
+\hypersetup{
+  hidelinks
+}
+
+\endinput
